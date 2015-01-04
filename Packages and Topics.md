@@ -1,0 +1,41 @@
+# Modules and Topics
+
+## Overview
+
+This page contains the details of what each system module does, and which
+modules publish and subscribe to which topics. It is intended to give an
+overview of how the system is built and how everything fits together.
+
+## Arduino Modules
+
+### imu
+* **Description**: IMU reader board
+* **Advertises**: imu
+* **Subscribes**: -
+
+### motor
+* **Description**: Motor controller board
+* **Advertises**: deBug
+* **Subscribes**: cmd_vel_throttle, indicator_light_throttle
+
+## ROS Packages
+
+### mst_colorstat
+* **Description**: Vision module
+* **Advertises**: image_stat
+* **Subscribes**: camera/image_raw
+
+### mst_control
+* **Description**: Control module
+* **Advertises**: cmd_vel, indicator_light
+* **Subscribes**: nav_twist, target, joy
+
+### mst_navigation
+* **Description**: Navigation module
+* **Advertises**: nav_twist, map
+* **Subscribes**: target, image_stat, _image_edges_
+
+### mst_position
+* **Description**: GPS and IMU sensing module
+* **Advertises**: target, vo, move_base_simple/goal
+* **Subscribes**: imu, fix
