@@ -8,6 +8,10 @@ overview of how the system is built and how everything fits together.
 
 ## Arduino Modules
 
+In order to setup the arduino editor to work with ros you should follow this tutorial:
+http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup
+It is not necessary to build the arduino editor from source but pay close attention to "Install ros_lib into the Arduino Environment" as this describes the process that allows you to compile the ros code for arduino.
+
 ### imu
 * **Description**: IMU reader board
 * **Advertises**: imu
