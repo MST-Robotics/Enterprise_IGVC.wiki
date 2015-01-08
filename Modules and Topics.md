@@ -19,8 +19,8 @@ It is not necessary to build the arduino editor from source but pay close attent
 
 ### motor
 * **Description**: Motor controller board
-* **Advertises**: deBug
-* **Subscribes**: cmd_vel_throttle, indicator_light_throttle
+* **Advertises**: -
+* **Subscribes**: cmd_vel, indicator_light
 
 ## ROS Packages
 
