@@ -47,3 +47,5 @@ It is not necessary to build the arduino editor from source but pay close attent
 ## ROS Graph
 
 ![ROS Graph](rosgraph.png "ROS Graph")
+
+[![ROS Graph](rosgraph.png "ROS Graph")](rosgraph.png)
