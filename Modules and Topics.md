@@ -43,3 +43,7 @@ It is not necessary to build the arduino editor from source but pay close attent
 * **Description**: GPS and IMU sensing module
 * **Advertises**: target, vo, move_base_simple/goal
 * **Subscribes**: imu, fix
+
+## ROS Graph
+
+![ROS Graph](rosgraph.png "ROS Graph")
