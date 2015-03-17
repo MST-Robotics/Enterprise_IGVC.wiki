@@ -1,8 +1,7 @@
 You might as well run the graphical installer first thing:
 
-cd ${HOME}/NVIDIA-INSTALLER
-
-sudo ./installer.sh
+    cd ${HOME}/NVIDIA-INSTALLER
+    sudo ./installer.sh
 
 Then reboot the board.
 
@@ -13,7 +12,7 @@ https://devtalk.nvidia.com/default/topic/795734/embedded-systems/-customkernel-t
 The stock Nvidia kernel doesn't include support for as many devices as the Grinch Kernel does. The host computer setup is to be performed on an Ubuntu computer with the Jetson board connected in force recovery mode. If you would like to have more space on the internal EMMC (the default is about 8GB), then instead of doing the 
 sudo ./flash.sh jetson-tk1 mmcblk0p1 step, instead do 
 
-sudo ./flash.sh -S 14580MiB jetson-tk1 mmcblk0p1
+    sudo ./flash.sh -S 14580MiB jetson-tk1 mmcblk0p1
 
 That gives you 14.58 GB of usable space on the Jetson board. Continue to follow the guide above.
 
@@ -21,22 +20,22 @@ Once your Jetson board is flashed, reboot it, connect it to a monitor, and login
 
 Then, before you do anything else, do this step:
 
-sudo apt-mark hold xserver-xorg-core
+    sudo apt-mark hold xserver-xorg-core
 
 This prevents any overwrites to the Nvidia Graphics Driver. Then, add the universe repository:
 
-sudo apt-add-repository universe
-sudo apt-get update
+    sudo apt-add-repository universe
+    sudo apt-get update
 
 This will be pretty useful in the future:
 
-sudo apt-get install bash-completion command-not-found
+    sudo apt-get install bash-completion command-not-found
 
 If you don't want any of those pesky ads, then do this:
 
-gsettings set com.canonical.Unity.Lenses disabled-scopes "['more_suggestions-amazon.scope', \
-    'more_suggestions-u1ms.scope', 'more_suggestions-populartracks.scope', 'music-musicstore.scope', \
-    'more_suggestions-ebay.scope', 'more_suggestions-ubuntushop.scope', 'more_suggestions-skimlinks.scope']"
+    gsettings set com.canonical.Unity.Lenses disabled-scopes "['more_suggestions-amazon.scope', \
+        'more_suggestions-u1ms.scope', 'more_suggestions-populartracks.scope', 'music-musicstore.scope', \
+        'more_suggestions-ebay.scope', 'more_suggestions-ubuntushop.scope', 'more_suggestions-skimlinks.scope']"
 
 Follow this guide to install CUDA and OpenCV. It also shows you how to boost your Jetson's performance.
 
@@ -48,9 +47,9 @@ After installing CUDA, OpenCV and ROS, if you have code that uses OpenCV and ROS
 
 http://l0g1x.pl/?p=39
 
-To just sum up what the above link will say, download his debian file (from link below) and install it via
+To just sum up what the above link will say, download his debian file (from link below) and install it via:
 
-sudo dpkg -i ros-indigo-cv-bridge-tegra_1.11.6-l0g1x-2.deb      to install it.
+    sudo dpkg -i ros-indigo-cv-bridge-tegra_1.11.6-l0g1x-2.deb
 
 https://www.dropbox.com/s/2i2pu3zjm4e9zu5/ros-indigo-cv-bridge-tegra_1.11.6-l0g1x-2.deb?dl=0
 ^^^^^^^^^^(Here is the link to his debian file, or you can just get it from here too http://l0g1x.pl/?p=39)
