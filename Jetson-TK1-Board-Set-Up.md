@@ -54,6 +54,7 @@ To just sum up what the above link will say, download his debian file (from link
 https://www.dropbox.com/s/2i2pu3zjm4e9zu5/ros-indigo-cv-bridge-tegra_1.11.6-l0g1x-2.deb?dl=0
 ^^^^^^^^^^(Here is the link to his debian file, or you can just get it from here too http://l0g1x.pl/?p=39)
 
+**Remote Desktop:**
+To setup remote desktop follow the instructions here: https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-14-04.
 
-
-
+To connect to the jetson afterwards copy this script and run it.  Make sure to chmod +x to allow it to run as an executable
