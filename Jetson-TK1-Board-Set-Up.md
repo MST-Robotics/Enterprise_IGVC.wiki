@@ -58,9 +58,9 @@ https://www.dropbox.com/s/2i2pu3zjm4e9zu5/ros-indigo-cv-bridge-tegra_1.11.6-l0g1
 To setup remote desktop follow the instructions here: https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-14-04.
 
 To connect to the jetson afterwards copy this script and run it.  Make sure to chmod +x to allow it to run as an executable
-  #!/bin/sh
 
-  ssh -C -f -L 5901:localhost:5901 ubuntu@jetson \
-      x11vnc -safer -localhost -nopw -once -display :1 \
-      && sleep 5 \
-      && vncviewer localhost:1
+    #!/bin/sh
+    ssh -C -f -L 5901:localhost:5901 ubuntu@jetson \
+        x11vnc -safer -localhost -nopw -once -display :1 \
+        && sleep 5 \
+        && vncviewer localhost:1
