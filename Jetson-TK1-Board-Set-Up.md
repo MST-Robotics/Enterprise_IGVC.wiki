@@ -65,4 +65,4 @@ To connect to the jetson afterwards copy this script and run it.  Make sure to c
         && sleep 5 \
         && vncviewer localhost:1
 
-The jetson uses a package called robot_upstart to create a service that runs the code automatically on startup.  Documentation for this package can be found at [https://wiki.ros.org/robot_upstart](wiki.ros.org/robot_upstart).
+The jetson uses a package called robot_upstart to create a service that runs the code automatically on startup.  Documentation for this package can be found at [https://wiki.ros.org/robot_upstart](https://wiki.ros.org/robot_upstart).
